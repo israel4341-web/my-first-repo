@@ -1,2 +1,2 @@
 # My First Repository
-This is my first GitHub project.
+This is the main branch version.
