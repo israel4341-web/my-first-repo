@@ -10,6 +10,13 @@
 - Assigned tasks to team members.
 - Created a sprint board.
 
+### Materials Presented
+- User Stories: user-stories.md
+- Prioritized Backlog: prioritized-backlog.md
+- Task Breakdown: task-breakdown.md
+- Task Assignment: task-assignment.md
+- Trello Sprint Board: https://trello.com/b/2dgLv6cU/e-commerce
+
 ### Challenges Faced
 - Estimating the time required for tasks.
 - Deciding which features were most important.
