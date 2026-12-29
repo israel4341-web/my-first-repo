@@ -1,0 +1,15 @@
+flowchart LR
+    Librarian([Librarian])
+    Member([Member])
+
+    subgraph LMS[Library Management System]
+        Borrow((Borrow Book))
+        Return((Return Book))
+        Search((Search Catalog))
+        Add((Add Book))
+    end
+
+    Member --- Borrow
+    Member --- Return
+    Member --- Search
+    Librarian --- Add

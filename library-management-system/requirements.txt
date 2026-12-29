@@ -1,0 +1,24 @@
+LIBRARY MANAGEMENT SYSTEM
+
+1. Project Objective
+To develop a digital system for managing library books and borrowing activities.
+
+2. Stakeholders
+- Students
+- Librarians
+- Administrators
+
+3. Functional Requirements
+- User login
+- Search for books
+- Borrow books
+- Return books
+- Manage book records
+- Track overdue books
+
+4. Non-Functional Requirements
+- Security
+- Reliability
+- Performance
+- Usability
+- Availability

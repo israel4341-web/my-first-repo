@@ -1,0 +1,17 @@
+classDiagram
+    class Task {
+        +int id
+        +String description
+        +boolean isCompleted
+        +markComplete()
+    }
+
+    class User {
+        +int id
+        +String name
+        +String email
+        +addTask()
+        +removeTask()
+    }
+
+    User "1" --> "0..*" Task : manages

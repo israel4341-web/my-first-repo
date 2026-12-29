@@ -1,0 +1,14 @@
+flowchart TD
+    Start([Start])
+    Enter[Enter username and password]
+    Validate{Validate credentials}
+    Success[Access dashboard]
+    Error[Display error message]
+    End([End])
+
+    Start --> Enter
+    Enter --> Validate
+    Validate -->|Valid| Success
+    Validate -->|Invalid| Error
+    Error --> Enter
+    Success --> End
